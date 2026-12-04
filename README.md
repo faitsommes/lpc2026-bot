@@ -7,8 +7,7 @@ most gold in the bank.
 
 We competed as a team of three: Daniel Corbalan Carbonell, Alejandro Marin Palazon and Kevin Silver.
 
-**Result: Utah State University winners** — the top USU team, awarded the USU prize ($200) —
-**and 7th of 16 overall** in the tournament final.
+**Result: Utah State University winners and 7th of 16 overall** in the tournament final.
 
 ## Results
 
@@ -104,3 +103,7 @@ included here.
 - Team Chaches, Utah State University: Daniel Corbalan Carbonell, Alejandro Marin Palazon and Kevin
   Silver.
 - The game, its server and the starter client are by Lucid Software.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The game and Lucid's starter client are not covered by it.
