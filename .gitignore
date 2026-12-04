@@ -1,0 +1,14 @@
+# Lucid's official starter files (not ours to redistribute).
+bot/bot_client.py
+bot/bot_template.py
+
+# Python
+__pycache__/
+*.pyc
+
+# Run outputs
+*.log
+*.jsonl
+bot/practice_logs/
+bot/ga_runs/
+replays/
